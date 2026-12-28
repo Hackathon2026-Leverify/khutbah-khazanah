@@ -1,10 +1,44 @@
-# خطبہ خزانہ (Khutbah Khazanah)
+<p align="center"><img src="logo.png" alt="Madrassa logo" height="140"></p>
 
-An Urdu app that helps imams prepare each Friday's khutbah. A madrassa.pk project.
+<h1 align="center">خطبہ خزانہ · Khutbah Khazanah</h1>
 
-## Open it
+<p align="center"><b><a href="https://deft-douhua-6fecf0.netlify.app">Open the live app</a></b> (free, no sign-in, works on a phone)</p>
 
-Double-click `index.html`. There is nothing to install. Put the official logo beside it, named `logo.png`.
+Khutbah Khazanah is a free Urdu app that helps khateebs learn public speaking and prepare their Friday khutbah. A madrassa.pk project.
+
+**The challenge.** Every Friday, millions of Pakistanis listen to the khateeb. Yet many khateebs prepare alone, with little time, few books within reach, references that are hard to check, and little training in speaking.
+
+**The remedy.** Khutbah Khazanah turns 23 lectures into short, simple lessons. The khateeb chooses a school of thought, books and a topic from a 52-Friday calendar. One tap then gives a khutbah in Arabic and Urdu, with references, ready to review and deliver.
+
+| Two choices | Learn | Profile | 52 Fridays | Khutbah |
+|---|---|---|---|---|
+| ![First screen](docs/home.png) | ![A lesson](docs/lesson.png) | ![School of thought](docs/profile.png) | ![Calendar](docs/calendar.png) | ![Finished khutbah](docs/khutbah.png) |
+
+### Try it in two minutes
+
+1. Open the [live app](https://deft-douhua-6fecf0.netlify.app) and tap **خطبہ تیار کریں** (Prepare a khutbah).
+2. Choose a school of thought. Suggested books are already ticked.
+3. Pick a Friday from the calendar, then tap **خطبہ بنائیں** (Create the khutbah).
+4. Read the khutbah and its references. Copy it, or save it as PDF or Word.
+5. Go back to the start and tap **آئیں خطابت سیکھیں** (Learn to speak) to see the lessons.
+
+<div dir="rtl">
+
+### تعارف
+
+خطبہ خزانہ ایک مفت اردو ایپ ہے جو خطباء کو خطابت سیکھنے اور جمعہ کا خطبہ تیار کرنے میں مدد دیتی ہے۔
+
+**مشکل:** ہر جمعہ لاکھوں پاکستانی خطیب کی بات سنتے ہیں، مگر بہت سے خطیب اکیلے تیاری کرتے ہیں۔ وقت کم ہوتا ہے، کتابیں آسانی سے نہیں ملتیں، حوالوں کی جانچ مشکل ہوتی ہے اور خطابت کی تربیت بھی کم ملتی ہے۔
+
+**حل:** خطبہ خزانہ نے ۲۳ لیکچروں کو چھوٹے اور آسان اسباق میں ڈھال دیا ہے۔ خطیب اپنا مکتبہِ فکر، اپنی کتابیں اور ۵۲ جمعوں کے کیلنڈر سے موضوع چنتا ہے۔ پھر ایک بٹن دبانے پر عربی اور اردو میں باحوالہ خطبہ سامنے آ جاتا ہے، جسے وہ دیکھ کر منبر پر پیش کر سکتا ہے۔
+
+</div>
+
+---
+
+## Run it on a computer
+
+Double-click `index.html`. There is nothing to install.
 
 ## How it works
 
