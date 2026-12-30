@@ -44,8 +44,7 @@ function profile(){
 function home(){
   const n=lessons().filter(l=>S.learn[l[0]]).length;cur=null;mkDate='';
   return `<section class="hello"><h1>السلام علیکم${S.profile.name?'، '+esc(S.profile.name):''}</h1><p>آج کیا کرنا ہے؟</p></section>
-  <div class="choices"><button class="choice a" data-act="nav" data-k="learn">${icon('learn',44)}<b>آئیں خطابت سیکھیں</b><span>۲۳ لیکچر، منبر کے آداب، تلاوت اور مشق</span>${n?`<span class="tag">${ur(n)} سبق مکمل</span>`:''}</button>
-  <button class="choice b" data-act="nav" data-k="make" data-w="1">${icon('make',44)}<b>خطبہ تیار کریں</b><span>پہلے پروفائل اور کتابیں، پھر ۵۲ جمعوں کا کیلنڈر، پھر مکمل خطبہ</span></button></div>`;
+  <div class="choices">${[['a','learn','آئیں خطابت سیکھیں','جو منبر پر بہتر بولنا چاہتے ہیں','۲۳ لیکچر، منبر کے آداب، تلاوت اور مشق','سیکھنا شروع کریں',''],['b','make','خطبہ تیار کریں','جنہیں اس جمعہ کا خطبہ چاہیے','پہلے پروفائل اور کتابیں، پھر ۵۲ جمعوں کا کیلنڈر، پھر مکمل خطبہ','تیاری شروع کریں',' data-w="1"']].map(([c,k,t,w,d,g,x])=>`<button class="choice ${c}" data-act="nav" data-k="${k}"${x}><span class="ch"><span class="tile">${icon(k,32)}</span><b>${t}</b></span><span class="who">${w}</span><span class="mute">${d}</span>${k==='learn'&&n?`<span class="tag">${ur(n)} سبق مکمل</span>`:''}<span class="go">${g}</span></button>`).join('')}</div>`;
 }
 
 /* ---------- خطابت سیکھیں ---------- */

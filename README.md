@@ -100,7 +100,7 @@ Everything is saved in the browser on that device. Use Settings to download a ba
 - Delivery guidance: madrassa.pk brief, and the 23 lectures of the Dawah Academy (IIUI) Terbiyat Aimmah course, summarised in our own words. Lecture titles are inferred from content. Names, narrations and statistics still awaiting scholar verification were left out
 - Qur'an Arabic text: QuranEnc.com, via the `quran-json` package
 - Urdu Qur'an translations: Tanzil.net and fawazahmed0/quran-api. Tanzil asks that its translations be used for non-commercial purposes
-- Fonts: Noto Nastaliq Urdu and Amiri Quran (SIL Open Font License)
+- Fonts: Jameel Noori Nastaleeq version 2 (a lighter web copy; the font's own notice says "This Font Is Free Of Charge For Urdu Lovers"), Noto Nastaliq Urdu and Amiri Quran (SIL Open Font License)
 
 ## Adding a book
 
