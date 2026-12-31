@@ -14,6 +14,14 @@ Khutbah Khazanah is a free Urdu app that helps khateebs learn public speaking an
 |---|---|---|---|---|
 | ![First screen](docs/home.png) | ![A lesson](docs/lesson.png) | ![School of thought](docs/profile.png) | ![Calendar](docs/calendar.png) | ![Finished khutbah](docs/khutbah.png) |
 
+### Watch the videos
+
+| English (56 seconds) | اردو (56 seconds) | اردو, step by step (2 min 41 s) |
+|---|---|---|
+| [![Watch the English video](docs/video-english.jpg)](https://github.com/Hackathon2026-Leverify/khutbah-khazanah/blob/main/docs/video-english.mp4) | [![Watch the short Urdu video](docs/video-urdu.jpg)](https://github.com/Hackathon2026-Leverify/khutbah-khazanah/blob/main/docs/video-urdu.mp4) | [![Watch the detailed Urdu video](docs/video-detailed-urdu.jpg)](https://github.com/Hackathon2026-Leverify/khutbah-khazanah/blob/main/docs/video-detailed-urdu.mp4) |
+
+Click a picture to open the video, then press play.
+
 ### Try it in two minutes
 
 1. Open the [live app](https://deft-douhua-6fecf0.netlify.app) and tap **خطبہ تیار کریں** (Prepare a khutbah).
