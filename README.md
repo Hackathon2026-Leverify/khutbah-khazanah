@@ -18,9 +18,9 @@ Khutbah Khazanah is a free Urdu app that helps khateebs learn public speaking an
 
 | English (56 seconds) | اردو (56 seconds) | اردو, step by step (2 min 41 s) |
 |---|---|---|
-| [![Watch the English video](docs/video-english.jpg)](https://github.com/Hackathon2026-Leverify/khutbah-khazanah/blob/main/docs/video-english.mp4) | [![Watch the short Urdu video](docs/video-urdu.jpg)](https://github.com/Hackathon2026-Leverify/khutbah-khazanah/blob/main/docs/video-urdu.mp4) | [![Watch the detailed Urdu video](docs/video-detailed-urdu.jpg)](https://github.com/Hackathon2026-Leverify/khutbah-khazanah/blob/main/docs/video-detailed-urdu.mp4) |
+| [![Watch the English video](docs/video-english.jpg)](https://cdn.jsdelivr.net/gh/Hackathon2026-Leverify/khutbah-khazanah@8acc559de3248000daa0354d093a052573f14041/docs/video-english.mp4) | [![Watch the short Urdu video](docs/video-urdu.jpg)](https://cdn.jsdelivr.net/gh/Hackathon2026-Leverify/khutbah-khazanah@8acc559de3248000daa0354d093a052573f14041/docs/video-urdu.mp4) | [![Watch the detailed Urdu video](docs/video-detailed-urdu.jpg)](https://cdn.jsdelivr.net/gh/Hackathon2026-Leverify/khutbah-khazanah@8acc559de3248000daa0354d093a052573f14041/docs/video-detailed-urdu.mp4) |
 
-Click a picture to open the video, then press play.
+Click a picture to play the video in your browser.
 
 ### Try it in two minutes
 
